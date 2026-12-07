@@ -16,3 +16,4 @@ wp-content/upgrade/
 # Temporary files
 *.tmp
 *.bak
+wp-content/wflogs/
